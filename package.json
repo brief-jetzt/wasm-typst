@@ -14,7 +14,7 @@
   },
   "devDependencies": {
     "oxfmt": "^0.80.0",
-    "oxlint": "^1.95.0",
+    "oxlint": "^1.100.0",
     "oxlint-tsgolint": "^7.0.2009",
     "tsdown": "^0.23.7",
     "typescript": "^7.0.2",
